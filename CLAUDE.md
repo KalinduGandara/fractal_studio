@@ -46,7 +46,7 @@ Dev: pytest, ruff. No other runtime dependencies without asking the user.
 - Colour = `density * log(1 + nu - nu_ref) + offset` with `nu_ref` the frame's low-percentile escape count, EMA-smoothed (0.5 s) in zoom mode, `0` in Julia mode (keeps loops exact).
 - Julia videos must loop seamlessly: whole turns of path/rotation/palette per loop, audio `loop=True` (reverb tail and bells wrap to the start).
 - Before committing visual changes, render a short sample, extract frames with ffmpeg and look at them.
-- Commits: conventional (`feat(zoom): ...`, `fix(audio): ...`), ending with the Co-Authored-By line. Never push.
+- Commits: conventional (`feat(zoom): ...`, `fix(audio): ...`). No AI attribution trailer. Never push.
 
 ## Recipes
 **Add a zoom target**: a deep zoom needs a center *exactly* on detail at every scale. Find one by
